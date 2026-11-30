@@ -1,0 +1,26 @@
+[
+    {
+        "session_id": 1,
+        "teacher_id": "T01",
+        "teacher_name": "Faiza",
+        "course_code": "FIN-201",
+        "course_name": "Financial Accounting",
+        "section_id": "BSFT-3A",
+        "room_id": "R101",
+        "day": "Monday",
+        "start": 540,
+        "end": 600
+    },
+    {
+        "session_id": 2,
+        "teacher_id": "T01",
+        "teacher_name": "Faiza",
+        "course_code": "FIN-201",
+        "course_name": "Financial Accounting",
+        "section_id": "BSFT-3A",
+        "room_id": "R102",
+        "day": "Tuesday",
+        "start": 600,
+        "end": 660
+    }
+]

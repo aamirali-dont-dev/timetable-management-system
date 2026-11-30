@@ -4,7 +4,7 @@ import json
 from models import ClassSession, Teacher, Course
 
 
-def save(sessions):
+def save(sessions, filename="timetable.json"):
 
     data = []
 
@@ -12,21 +12,22 @@ def save(sessions):
         data.append(s.to_dict())
 
     try:
-        with open("timetable.json", "w") as file:
+        with open(filename, "w") as file:
             json.dump(data, file, indent=4)
 
-        print("Timetable saved successfully!")
-
+        return True
+    
     except Exception as e:
         print("Error saving timetable:", e)
+        return False
 
 
-def load():
+def load(filename="timetable.json"):
 
     sessions = []
 
     try:
-        with open("timetable.json", "r") as file:
+        with open(filename, "r") as file:
             data = json.load(file)
 
     except FileNotFoundError:
@@ -49,6 +50,7 @@ def load():
     return sessions
 
 
+
 # Small test
 if __name__ == "__main__":
 
@@ -65,11 +67,12 @@ if __name__ == "__main__":
         "Tuesday", 600, 660, 2
     )
 
-    save([s1, s2])
+    save([s1, s2], "test_timetable.json")
 
-    loaded = load()
+    loaded = load("test_timetable.json")
 
-    print("\nLoaded Timetable:")
+    print("Save to a normal file:", save([s1, s2], "test_timetable.json"))       # True
+    print("Save to a missing folder:", save([s1, s2], "no_such_folder/test.json"))  # error message, then False
 
     for s in loaded:
         print(s)
