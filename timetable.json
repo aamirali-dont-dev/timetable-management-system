@@ -2,8 +2,8 @@
     {
         "session_id": 1,
         "teacher_id": "T01",
-        "teacher_name": "Faiza",
-        "course_code": "FIN-201",
+        "teacher_name": "Ayesha",
+        "course_code": "ACC-101",
         "course_name": "Financial Accounting",
         "section_id": "BSFT-3A",
         "room_id": "R101",
@@ -14,13 +14,61 @@
     {
         "session_id": 2,
         "teacher_id": "T01",
-        "teacher_name": "Faiza",
-        "course_code": "FIN-201",
+        "teacher_name": "Ayesha",
+        "course_code": "ACC-101",
         "course_name": "Financial Accounting",
+        "section_id": "BSFT-3B",
+        "room_id": "R101",
+        "day": "Monday",
+        "start": 600,
+        "end": 660
+    },
+    {
+        "session_id": 3,
+        "teacher_id": "T02",
+        "teacher_name": "Bilal",
+        "course_code": "FIN-201",
+        "course_name": "Corporate Finance",
         "section_id": "BSFT-3A",
         "room_id": "R102",
+        "day": "Monday",
+        "start": 660,
+        "end": 750
+    },
+    {
+        "session_id": 4,
+        "teacher_id": "T03",
+        "teacher_name": "Sana",
+        "course_code": "CS-110",
+        "course_name": "Introduction to Python",
+        "section_id": "BSFT-3B",
+        "room_id": "LAB-1",
         "day": "Tuesday",
-        "start": 600,
+        "start": 540,
+        "end": 660
+    },
+    {
+        "session_id": 5,
+        "teacher_id": "T02",
+        "teacher_name": "Bilal",
+        "course_code": "FIN-201",
+        "course_name": "Corporate Finance",
+        "section_id": "BSFT-3B",
+        "room_id": "R102",
+        "day": "Wednesday",
+        "start": 840,
+        "end": 930
+    },
+    {
+        "session_id": 6,
+        "teacher_id": "T03",
+        "teacher_name": "Sana",
+        "course_code": "CS-110",
+        "course_name": "Introduction to Python",
+        "section_id": "BSFT-3A",
+        "room_id": "LAB-1",
+        "day": "Thursday",
+        "start": 540,
         "end": 660
     }
 ]
